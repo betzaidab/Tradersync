@@ -127,9 +127,11 @@ Betza publica con Publer usando la carga masiva por CSV. Cuando apruebe posts en
 
 Subirlo a Publer y elegir **las dos cuentas** (X e Instagram) lo hace Betza.
 
-### 8. Publicar directo con Chrome (si Betza lo pide)
+### 8. Publicar directo en X e Instagram (si Betza lo pide)
 
-Si Betza pide publicar ya (en vez de usar Publer), sigue `references/publicar-chrome.md`: abres X e Instagram en su Chrome, compruebas que la cuenta activa sea la que ella autorizó, preparas el post con el texto y la imagen aprobados y **le preguntas antes de cada clic en publicar**. Publica en el momento; no programa.
+**Por API (la forma preferida):** si las claves de X e Instagram están configuradas, sigue `references/publicar-api.md`: compruebas las cuentas con `check`, simulas, y publicas con `--confirmo` solo después del sí de Betza para cada red. Publica en el momento.
+
+**Por Chrome (si no hay claves configuradas):** sigue `references/publicar-chrome.md`: abres X e Instagram en su Chrome, compruebas que la cuenta activa sea la que ella autorizó, preparas el post con el texto y la imagen aprobados y **le preguntas antes de cada clic en publicar**. Publica en el momento; no programa.
 
 ## Lo que no haces
 

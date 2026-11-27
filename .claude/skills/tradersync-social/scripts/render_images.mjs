@@ -92,6 +92,8 @@ for (const s of spec.slides) {
   const out = resolve(base, spec.outDir, s.file);
   mkdirSync(dirname(out), { recursive: true });
   await p.screenshot({ path: out });
+  // Instagram's API only accepts JPEG: export a .jpg twin of every .png.
+  if (/\.png$/i.test(out)) await p.screenshot({ path: out.replace(/\.png$/i, '.jpg'), type: 'jpeg', quality: 92 });
   rmSync(tmp);
   await p.close();
   console.log('saved', s.file);

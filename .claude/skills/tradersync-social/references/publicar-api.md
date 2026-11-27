@@ -20,7 +20,13 @@ Costo (revisado el 27 de noviembre de 2026): X cobra por uso (US$0.015 por post,
 
 ## La imagen de Instagram necesita una dirección pública
 
-La API de Instagram descarga la imagen desde internet y solo acepta **JPEG** (máximo 8 MB, formato entre 4:5 y 1.91:1). El script de imágenes ya exporta un `.jpg` junto a cada `.png`. Ese JPEG tiene que estar en una dirección pública `https://` antes de publicar; dónde alojarlo lo decide Betza (por ejemplo, un repositorio público de GitHub solo para imágenes ya aprobadas). No subas a un lugar público nada que no esté aprobado para publicarse.
+La API de Instagram descarga la imagen desde internet y solo acepta **JPEG** (máximo 8 MB, formato entre 4:5 y 1.91:1). El script de imágenes ya exporta un `.jpg` junto a cada `.png`. Ese JPEG tiene que estar en una dirección pública `https://` antes de publicar. Se aloja en el repositorio **público** de GitHub `betzaidab/tradersync-social-images` (en la computadora: `D:/tradersync-social-images`), solo con imágenes ya aprobadas:
+
+1. Copia el JPEG aprobado como `<lunes de la semana>/<día>.jpg` (por ejemplo `2026-11-30/miercoles.jpg`).
+2. `git add`, `git commit` y `git push` en esa carpeta.
+3. La dirección queda así: `https://raw.githubusercontent.com/betzaidab/tradersync-social-images/main/2026-11-30/miercoles.jpg`. Comprueba que responde 200 antes de publicar.
+
+No subas a ese repositorio nada que no esté aprobado para publicarse: todo lo que entra es visible para cualquiera.
 
 ## Configuración inicial (una sola vez, la hace Betza)
 

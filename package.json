@@ -1,0 +1,11 @@
+{
+  "name": "tradersync-social-agent",
+  "private": true,
+  "description": "Agente de contenido de TraderSync para X e Instagram (Claude Code skill).",
+  "scripts": {
+    "setup": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}

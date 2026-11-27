@@ -1,0 +1,12 @@
+{
+ "logo": "../../capturas/tradersync-logo-white.webp",
+ "outDir": ".",
+ "slides": [
+  {"file": "lunes/img-1.png", "size": "ig", "label": "Cyber Monday", "title": "Your most expensive mistake this year has a name.", "titleSize": 84,
+   "body": "Find it before January.<br><br>[% descuento] OFF · code [código]<br>Ends [fecha fin] · tradersync.com"},
+  {"file": "miercoles/img-1.png", "size": "ig", "label": "Our demo account", "title": "FOMO wasn't the worst one.", "titleSize": 84, "note": "TraderSync demo account",
+   "image": {"src": "../../capturas/2026-11-30/mk-table.png", "w": 690, "h": 285, "width": 904, "highlights": [{"box": [8, 82, 674, 40]}]}},
+  {"file": "viernes/img-1.png", "size": "ig", "label": "Our demo account", "title": "One day carried the whole month.", "titleSize": 76, "note": "TraderSync demo account",
+   "image": {"src": "../../capturas/2026-11-30/cal-3weeks.png", "w": 1030, "h": 702, "width": 904, "highlights": [{"box": [154, 286, 137, 202]}]}}
+ ]
+}
